@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KARAVELA.NET // Freestyle, Dark Ska & Laboratorio IA</title>
+  <meta name="description" content="Portal oficial de Karavela (Karavela.net). Freestyler de Anzoátegui, Venezuela (Rap Sin Groserías, Liga del Futuro), artista Dark Ska / Industrial Noir y creador con Inteligencia Artificial.">
+  <meta name="keywords" content="Karavela, Karavelanet, Freestyle Venezuela, Rap Sin Groserías, Chang vs Karavela, Polar vs Karavela, Dark Ska, Industrial Noir, Música IA, Anzoátegui">
+  
+  <!-- Fuentes de Google para look editorial oscuro + terminal -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #050507;
+      --surface: #0d0d12;
+      --surface-hover: #14141c;
+      --border: #1f1f2b;
+      --text: #f4f4f5;
+      --muted: #8e8e9e;
+      --accent: #e11d48;
+      --accent-glow: rgba(225, 29, 72, 0.25);
+      --cyan: #06b6d4;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Space Grotesk', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+      background-image: 
+        radial-gradient(circle at 15% 10%, rgba(225, 29, 72, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 85% 60%, rgba(6, 182, 212, 0.05) 0%, transparent 40%);
+    }
+
+    /* Barra de navegación fija */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(5, 5, 7, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+    }
+    .nav-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .logo {
+      font-family: 'Space Mono', monospace;
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 2px;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .logo span { color: var(--accent); }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.8rem;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--text); }
+
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+
+    /* Hero Section */
+    .hero {
+      padding: 80px 0 60px;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.75rem;
+      padding: 6px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--accent);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    .hero h1 {
+      font-size: clamp(2.5rem, 6vw, 4.2rem);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -1.5px;
+      margin-bottom: 20px;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #fff, var(--muted));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .manifesto {
+      font-family: 'Space Mono', monospace;
+      font-size: 1.05rem;
+      color: var(--accent);
+      border-left: 2px solid var(--accent);
+      padding-left: 16px;
+      margin-bottom: 24px;
+      max-width: 680px;
+    }
+    .hero-desc {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 720px;
+      margin-bottom: 32px;
+    }
+    .hero-desc strong { color: var(--text); }
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    /* Botones */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 4px 20px var(--accent-glow);
+    }
+    .btn-primary:hover {
+      background: #be123c;
+      transform: translateY(-2px);
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover {
+      border-color: var(--text);
+      background: var(--surface-hover);
+    }
+
+    /* Secciones */
+    section {
+      padding: 70px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-header {
+      margin-bottom: 36px;
+    }
+    .section-tag {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .section-header h2 {
+      font-size: 2rem;
+      letter-spacing: -0.5px;
+    }
+
+    /* Reproductor destacado */
+    .featured-media {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      align-items: center;
+    }
+    @media (max-width: 768px) {
+      .featured-media { grid-template-columns: 1fr; }
+    }
+    .video-box {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .video-box iframe {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+    }
+    .featured-info h3 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+    .featured-info p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .tag {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      padding: 4px 10px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--muted);
+    }
+
+    /* Grid de Tarjetas */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #363649;
+      background: var(--surface-hover);
+    }
+    .card-meta {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--cyan);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 22px;
+    }
+    .price {
+      font-family: 'Space Mono', monospace;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 16px;
+    }
+    .price span {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    /* Footer */
+    footer {
+      padding: 50px 0;
+      text-align: center;
+      color: var(--muted);
+      font-family: 'Space Mono', monospace;
+      font-size: 0.8rem;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-bottom: 16px;
+    }
+    .footer-links a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .footer-links a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+
+  <!-- Navegación -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="logo">KARAVELA<span>.NET</span></a>
+      <div class="nav-links">
+        <a href="#musica">// MÚSICA & IA</a>
+        <a href="#batallas">// BATALLAS</a>
+        <a href="#store">// STORE</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- Hero -->
+    <header class="hero">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        ANZOÁTEGUI, VENEZUELA // ARCHIVO ACTIVO
+      </div>
+      <h1>KARAVELA <span>// LABORATORIO SONORO & FREESTYLE</span></h1>
+      <p class="manifesto">"No quiero ser tu ejemplo, soy un ejemplar en peligro de extinción."</p>
+      <p class="hero-desc">
+        Freestyler venezolano representante del oriente del país (<strong>Rap Sin Groserías</strong>, <strong>Liga del Futuro</strong>), compositor y creador experimental. Un puente entre la improvisación cruda de plaza, el <strong>Dark Ska / Industrial Noir</strong> y la creación audiovisual asistida por <strong>Inteligencia Artificial</strong>.
+      </p>
+      <div class="hero-actions">
+        <a href="https://youtube.com" target="_blank" class="btn btn-primary">SUSCRIBIRSE EN YOUTUBE</a>
+        <a href="#store" class="btn btn-secondary">EXPLORAR CATÁLOGO & BEATS</a>
+      </div>
+    </header>
+
+    <!-- Sección Música & IA -->
+    <section id="musica">
+      <div class="section-header">
