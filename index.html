@@ -77,4 +77,991 @@
       line-height: 1.6;
       background-image:
         radial-gradient(circle at 50% 0%, rgba(168, 85, 247, 0.17) 0%, transparent 55%),
-        linear-gradient(rgba(168
+        linear-gradient(rgba(168, 85, 247, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(168, 85, 247, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 36px 36px, 36px 36px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* =========================================
+       BARRA SUPERIOR Y2K
+       ========================================= */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 5, 12, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-y2k);
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .brand {
+      font-family: var(--font-angel);
+      font-size: 1.38rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: var(--angel-white);
+      text-shadow: 0 0 14px var(--purple-glow);
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .brand span {
+      color: var(--purple-core);
+      font-size: 1rem;
+    }
+
+    nav {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted);
+      transition: color 0.2s, text-shadow 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--purple-soft);
+      text-shadow: 0 0 8px var(--purple-core);
+    }
+
+    /* =========================================
+       CONTENEDORES Y UTILIDADES
+       ========================================= */
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem 4rem;
+    }
+
+    section {
+      padding: 3.8rem 0 2.2rem;
+      border-bottom: 1px solid rgba(168, 85, 247, 0.16);
+    }
+
+    .section-tag {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--purple-soft);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      display: inline-block;
+      margin-bottom: 0.4rem;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-angel);
+      letter-spacing: 0.05em;
+    }
+
+    h2 {
+      font-size: clamp(1.65rem, 3.4vw, 2.3rem);
+      margin-bottom: 0.6rem;
+      text-shadow: 0 0 20px rgba(168, 85, 247, 0.25);
+    }
+
+    .section-intro {
+      color: var(--text-muted);
+      max-width: 700px;
+      margin-bottom: 2rem;
+      font-size: 1rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.72rem 1.3rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .btn-primary {
+      background: var(--purple-core);
+      color: #07050c;
+      border: 1px solid var(--purple-soft);
+      box-shadow: 0 0 18px var(--purple-glow);
+    }
+
+    .btn-primary:hover {
+      background: var(--purple-soft);
+      box-shadow: 0 0 26px rgba(168, 85, 247, 0.65);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: rgba(168, 85, 247, 0.08);
+      color: var(--angel-white);
+      border: 1px solid var(--border-y2k);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--purple-soft);
+      background: rgba(168, 85, 247, 0.18);
+    }
+
+    /* =========================================
+       1. PORTADA: ROPA, LIBROS Y FOTO DE KARAVELA
+       ========================================= */
+    .hero {
+      padding-top: 3.2rem;
+      padding-bottom: 3.2rem;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.3rem;
+      align-items: center;
+    }
+
+    .cherub-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.8rem;
+      border: 1px solid var(--border-bright);
+      background: rgba(168, 85, 247, 0.12);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--purple-soft);
+      margin-bottom: 1.1rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.8vw, 3.5rem);
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--purple-core);
+      text-shadow: 0 0 24px var(--purple-glow);
+    }
+
+    .hero-manifesto {
+      background: var(--bg-surface);
+      border-left: 3px solid var(--purple-core);
+      padding: 1rem 1.2rem;
+      margin: 1.3rem 0 1.6rem;
+      font-size: 0.95rem;
+    }
+
+    .hero-manifesto strong {
+      color: var(--purple-soft);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .hero-showcase {
+      border: 1px solid var(--border-bright);
+      background: var(--bg-card);
+      padding: 1.15rem;
+      box-shadow: 0 0 35px rgba(168, 85, 247, 0.18);
+    }
+
+    .showcase-header {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--purple-soft);
+      letter-spacing: 0.12em;
+      margin-bottom: 0.85rem;
+      text-align: center;
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .showcase-slot,
+    .photo-slot {
+      border: 1px dashed var(--border-y2k);
+      background: #0a0712;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 0.75rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .showcase-slot {
+      aspect-ratio: 3 / 4;
+    }
+
+    .photo-slot {
+      aspect-ratio: 4 / 3;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+    }
+
+    .showcase-slot img,
+    .photo-slot img,
+    .item-media img,
+    .interview-photo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .showcase-caption {
+      position: relative;
+      z-index: 2;
+      background: rgba(7, 5, 12, 0.86);
+      border: 1px solid var(--border-y2k);
+      padding: 0.45rem 0.6rem;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+    }
+
+    /* =========================================
+       CATÁLOGOS (MODA ÚNICA Y LIBROS)
+       ========================================= */
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .item-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-y2k);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .item-card:hover {
+      border-color: var(--purple-soft);
+      transform: translateY(-3px);
+    }
+
+    .item-media {
+      aspect-ratio: 4 / 3;
+      background: #0a0712;
+      border-bottom: 1px solid var(--border-y2k);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      padding: 1rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .item-tag {
+      position: relative;
+      z-index: 2;
+      align-self: flex-start;
+      position: absolute;
+      top: 0.65rem;
+      left: 0.65rem;
+      background: var(--bg-void);
+      border: 1px solid var(--purple-core);
+      color: var(--purple-soft);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      padding: 0.2rem 0.5rem;
+      text-transform: uppercase;
+    }
+
+    .item-body {
+      padding: 1.15rem;
+    }
+
+    .item-body h3 {
+      font-size: 1.12rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .item-body p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 0.9rem;
+    }
+
+    .item-meta {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--purple-soft);
+      display: block;
+    }
+
+    .item-footer {
+      padding: 0 1.15rem 1.15rem;
+    }
+
+    .item-footer .btn {
+      width: 100%;
+    }
+
+    /* =========================================
+       MÚSICA (IA Y NO IA)
+       ========================================= */
+    .filter-bar {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.6rem;
+    }
+
+    .filter-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-y2k);
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      padding: 0.5rem 1rem;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--purple-core);
+      color: #07050c;
+      border-color: var(--purple-soft);
+      font-weight: 600;
+    }
+
+    .track-list {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .track-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-y2k);
+      padding: 1.15rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .track-card.hidden {
+      display: none;
+    }
+
+    .track-info {
+      max-width: 660px;
+    }
+
+    .track-badge {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      padding: 0.18rem 0.55rem;
+      margin-bottom: 0.45rem;
+      border: 1px solid;
+      text-transform: uppercase;
+    }
+
+    .badge-no-ia {
+      border-color: #e9d5ff;
+      color: #f3e8ff;
+      background: rgba(233, 213, 255, 0.1);
+    }
+
+    .badge-ia {
+      border-color: var(--purple-core);
+      color: var(--purple-soft);
+      background: rgba(168, 85, 247, 0.18);
+    }
+
+    .track-info h3 {
+      font-size: 1.12rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .track-info p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* =========================================
+       FREESTYLE, FOTOS DE KARAVELA & FICHA
+       ========================================= */
+    .bio-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .bio-text p {
+      margin-bottom: 1rem;
+      color: #dfd8f2;
+    }
+
+    .my-photos-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+      margin-top: 1.2rem;
+    }
+
+    .stats-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-y2k);
+      padding: 1.3rem;
+    }
+
+    .stats-box h3 {
+      font-size: 1rem;
+      color: var(--purple-soft);
+      margin-bottom: 1rem;
+      border-bottom: 1px solid var(--border-y2k);
+      padding-bottom: 0.5rem;
+    }
+
+    .stats-list {
+      list-style: none;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .stats-list li span {
+      color: var(--purple-soft);
+      display: block;
+      font-size: 0.69rem;
+    }
+
+    /* =========================================
+       ENTREVISTAS A PERSONAS
+       ========================================= */
+    .interviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .interview-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-y2k);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .interview-photo {
+      aspect-ratio: 16 / 10;
+      background: #0a0712;
+      border-bottom: 1px solid var(--border-y2k);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      position: relative;
+    }
+
+    .interview-body {
+      padding: 1.25rem;
+    }
+
+    .interview-role {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--purple-soft);
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    .interview-body h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .interview-qa {
+      font-size: 0.9rem;
+      color: #dfd8f2;
+      margin-bottom: 0.7rem;
+    }
+
+    .interview-qa strong {
+      color: var(--purple-soft);
+    }
+
+    /* =========================================
+       DONACIONES Y PAGO MÓVIL
+       ========================================= */
+    .payment-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .pay-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-bright);
+      padding: 1.5rem;
+    }
+
+    .pay-card.disabled-future {
+      border-style: dashed;
+      border-color: var(--border-y2k);
+      opacity: 0.78;
+    }
+
+    .pay-data {
+      background: #08060e;
+      border: 1px solid var(--border-y2k);
+      padding: 1rem;
+      margin: 1rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      line-height: 1.85;
+    }
+
+    .copy-feedback {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--purple-soft);
+      margin-top: 0.6rem;
+      min-height: 1.1rem;
+    }
+
+    /* =========================================
+       FOOTER
+       ========================================= */
+    footer {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+
+    .social-links a:hover {
+      color: var(--purple-soft);
+    }
+
+    @media (max-width: 840px) {
+      .hero,
+      .bio-grid,
+      .payment-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <div class="nav-container">
+      <a href="#inicio" class="brand"><span>✦</span> KARAVELA <span>✦</span></a>
+      <nav aria-label="Navegación principal">
+        <a href="#moda">Moda</a>
+        <a href="#libros">Libros</a>
+        <a href="#musica">Música</a>
+        <a href="#freestyle">Freestyle</a>
+        <a href="#entrevistas">Entrevistas</a>
+        <a href="#apoyar">Pago Móvil</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. PORTADA: MODA, LIBROS Y FOTO DE KARAVELA -->
+    <section id="inicio" class="hero">
+      <div>
+        <div class="cherub-badge">✦ QUERUBÍN Y2K PÚRPURA // VANGUARDIA INDEPENDIENTE</div>
+        <h1>KARAVELA<br><em>MODA, LIBROS Y SONIDO SIN FRENO</em></h1>
+        <p class="section-intro">
+          Espacio oficial de Karavela: moda única, parches bordados a mano, novelas originales, freestyle de batalla y música en dos planos —producción manual y vanguardia con IA.
+        </p>
+
+        <div class="hero-manifesto">
+          <strong>Postura oficial:</strong> Utilizo la IA sin pena y soy vanguardista. Si no te gusta, escucha mis canciones sin IA. Ambos caminos conviven bajo mi dirección.
+        </div>
+
+        <div class="hero-actions">
+          <a href="#moda" class="btn btn-primary">Ver Moda Única</a>
+          <a href="#libros" class="btn btn-outline">Ver Libros</a>
+          <a href="#musica" class="btn btn-outline">Música (IA / No IA)</a>
+          <a href="#apoyar" class="btn btn-outline">Apoyar / Pago Móvil</a>
+        </div>
+      </div>
+
+      <!-- VITRINA INICIAL CON FOTO DE KARAVELA + ESTÉTICA MODA Y LIBROS -->
+      <aside class="hero-showcase" aria-label="Vitrina de Karavela, moda y libros">
+        <div class="showcase-header">✦ PORTAL VISUAL // KARAVELA &amp; UNIVERSO ✦</div>
+
+        <!-- Foto principal de Karavela en portada -->
+        <div class="photo-slot" style="margin-bottom: 0.85rem;">
+          <!-- Reemplaza por: <img src="img/karavela-portada.jpg" alt="Retrato de Karavela con estética Y2K púrpura"> -->
+          [FOTO 1 DE KARAVELA — Retrato / Escenario / Look Y2K]
+        </div>
+
+        <div class="showcase-grid">
+          <a href="#moda" class="showcase-slot">
+            <!-- Reemplaza por: <img src="img/moda-destacada.jpg" alt="Prenda única y parche Karavela"> -->
+            <div class="showcase-caption">
+              <strong>MODA ÚNICA</strong><br>
+              Prendas y parches.
+            </div>
+          </a>
+          <a href="#libros" class="showcase-slot">
+            <!-- Reemplaza por: <img src="img/libro-destacado.jpg" alt="Libro original de Karavela"> -->
+            <div class="showcase-caption">
+              <strong>LIBROS</strong><br>
+              Fantasía oscura y noir.
+            </div>
+          </a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- 2. MODA ÚNICA (SECCIÓN INDEPENDIENTE) -->
+    <section id="moda">
+      <span class="section-tag">01 // MODA ÚNICA &amp; TEXTIL</span>
+      <h2>Moda Única &amp; Parches</h2>
+      <p class="section-intro">
+        Prendas intervenidas, piezas de estética querubín Y2K / industrial noir y parches bordados a mano. Diseños con carácter propio para destacar fuera de lo genérico.
+      </p>
+
+      <div class="catalog-grid">
+        <article class="item-card">
+          <div class="item-media">
+            <span class="item-tag">Parche Bordado</span>
+            [Foto del parche bordado a mano — 30 cm]
+          </div>
+          <div class="item-body">
+            <h3>Parche Bordado a Mano — Edición Cráneo</h3>
+            <p>Bordado artesanal de gran formato para espalda o pecho en abrigos, chaquetas o prendas oscuras.</p>
+            <span class="item-meta">Pieza artesanal // Pedido directo</span>
+          </div>
+          <div class="item-footer">
+            <a href="#apoyar" class="btn btn-outline">Encargar con Pago Móvil</a>
+          </div>
+        </article>
+
+        <article class="item-card">
+          <div class="item-media">
+            <span class="item-tag">Prenda Única</span>
+            [Foto de prenda intervenida Y2K]
+          </div>
+          <div class="item-body">
+            <h3>Prenda Intervenida — Línea Querubín Y2K</h3>
+            <p>Pieza única con intervención estética, detalles contrastantes y corte amplio pensado para calle y tarima.</p>
+            <span class="item-meta">Edición única // Stock limitado</span>
+          </div>
+          <div class="item-footer">
+            <a href="#apoyar" class="btn btn-outline">Consultar y Pedir</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. LIBROS (SECCIÓN INDEPENDIENTE) -->
+    <section id="libros">
+      <span class="section-tag">02 // LITERATURA &amp; UNIVERSOS NARRATIVOS</span>
+      <h2>Libros</h2>
+      <p class="section-intro">
+        Proyectos literarios propios donde se cruzan la fantasía oscura, el noir urbano y la construcción de mundos con identidad propia.
+      </p>
+
+      <div class="catalog-grid">
+        <article class="item-card">
+          <div class="item-media">
+            <span class="item-tag">Novela // Fantasía Oscura</span>
+            [Portada o ilustración de Lilypads]
+          </div>
+          <div class="item-body">
+            <h3>Lilypads</h3>
+            <p>Novela ilustrada de fantasía oscura centrada en personajes, tensiones morales y atmósferas envolventes.</p>
+            <span class="item-meta">Proyecto narrativo original</span>
+          </div>
+          <div class="item-footer">
+            <a href="#apoyar" class="btn btn-outline">Apoyar la Obra</a>
+          </div>
+        </article>
+
+        <article class="item-card">
+          <div class="item-media">
+            <span class="item-tag">Thriller // Noir Urbano</span>
+            [Portada o ilustración de Malas Decisiones]
+          </div>
+          <div class="item-body">
+            <h3>Malas Decisiones</h3>
+            <p>Historia de tono noir urbano conectada con la estética nocturna y el universo narrativo de Karavela y Kat Valera.</p>
+            <span class="item-meta">Universo literario Karavela</span>
+          </div>
+          <div class="item-footer">
+            <a href="#apoyar" class="btn btn-outline">Apoyar / Consultar</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. MÚSICA: IA Y NO IA -->
+    <section id="musica">
+      <span class="section-tag">03 // MÚSICA SIN PREJUICIOS</span>
+      <h2>Música: Vanguardia IA &amp; Sin IA</h2>
+      <p class="section-intro">
+        Asumo la IA como vanguardia creativa sin pena; si prefieres lo tradicional, filtra directamente mis temas hechos sin IA.
+      </p>
+
+      <div class="filter-bar" role="group" aria-label="Filtrar catálogo musical">
+        <button class="filter-btn active" data-filter="all">Todo</button>
+        <button class="filter-btn" data-filter="no-ia">Solo Sin IA</button>
+        <button class="filter-btn" data-filter="ia">Solo Con IA</button>
+      </div>
+
+      <div class="track-list">
+        <article class="track-card" data-category="no-ia">
+          <div class="track-info">
+            <span class="track-badge badge-no-ia">SIN IA // PRODUCCIÓN MANUAL</span>
+            <h3>Puerto La Crew (feat. Yuri Boyka)</h3>
+            <p>Grabación y ejecución directa con identidad del oriente venezolano, sin inteligencia artificial.</p>
+          </div>
+          <a href="https://www.youtube.com/@karavelanet" target="_blank" rel="noopener" class="btn btn-outline">Escuchar en YouTube</a>
+        </article>
+
+        <article class="track-card" data-category="no-ia">
+          <div class="track-info">
+            <span class="track-badge badge-no-ia">SIN IA // INSTRUMENTALES &amp; MAQUETAS</span>
+            <h3>Archivo Instrumental &amp; Producción Manual</h3>
+            <p>Beats, composiciones y arreglos creados manualmente entre boom bap, darkwave y experimental.</p>
+          </div>
+          <a href="https://soundcloud.com/alive-in-the-tombstone" target="_blank" rel="noopener" class="btn btn-outline">Escuchar en SoundCloud</a>
+        </article>
+
+        <article class="track-card" data-category="ia">
+          <div class="track-info">
+            <span class="track-badge badge-ia">VANGUARDIA IA // CONCEPTUAL</span>
+            <h3>Bye, Ghost &amp; Exploraciones Kat Valera</h3>
+            <p>Dirección conceptual, letras y estética vanguardista asistida por IA dentro de mi universo narrativo.</p>
+          </div>
+          <a href="https://www.youtube.com/@karavelanet" target="_blank" rel="noopener" class="btn btn-primary">Ver en YouTube</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. FREESTYLE, SEGUNDA FOTO DE KARAVELA Y BIOGRAFÍA -->
+    <section id="freestyle">
+      <span class="section-tag">04 // FREESTYLE &amp; IDENTIDAD</span>
+      <h2>Freestyle, Escena y Trayectoria</h2>
+
+      <div class="bio-grid">
+        <div class="bio-text">
+          <p>
+            <strong>Karavela</strong> es freestyler, músico, escritor y creador visual en el oriente de Venezuela (Barcelona y Puerto La Cruz, Anzoátegui). Combina improvisación de doble tempo, métricas trabajadas y organización de espacios en la escena local como <strong>Costa Este Barcelona</strong>, <strong>Real Freestyle K.O.</strong> y <strong>UDO Battles</strong>.
+          </p>
+          <p>
+            Su propuesta une batalla, moda textil, literatura y música con o sin IA bajo una identidad propia sin depender de fórmulas convencionales.
+          </p>
+
+          <!-- Segunda foto tuya en la sección de identidad/escena -->
+          <div class="my-photos-grid">
+            <div class="photo-slot">
+              <!-- Reemplaza por: <img src="img/karavela-tarima.jpg" alt="Karavela en tarima o batalla de freestyle"> -->
+              [FOTO 2 DE KARAVELA — Tarima / Freestyle / Calle]
+            </div>
+            <div class="photo-slot">
+              <!-- Reemplaza por: <img src="img/karavela-creativo.jpg" alt="Karavela creando música o diseño"> -->
+              [FOTO EXTRA — Estudio / Taller / Detalle]
+            </div>
+          </div>
+        </div>
+
+        <aside class="stats-box">
+          <h3>DATOS CLAVE PARA INDEXACIÓN</h3>
+          <ul class="stats-list">
+            <li><span>NOMBRE ARTÍSTICO</span>Karavela / Kat Valera</li>
+            <li><span>ZONA</span>Barcelona / Puerto La Cruz, Anzoátegui, Venezuela</li>
+            <li><span>EJES</span>Moda Única, Libros, Música (IA y No IA), Freestyle, Entrevistas</li>
+            <li><span>CANAL</span>youtube.com/@karavelanet</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 6. ENTREVISTAS A PERSONAS -->
+    <section id="entrevistas">
+      <span class="section-tag">05 // VOCES Y CRÓNICA</span>
+      <h2>Entrevistas a Personas</h2>
+      <p class="section-intro">
+        Conversaciones, historias y miradas de personas reales de la escena, el arte y la calle. Cada entrevista suma contexto vivo para la comunidad y para la indexación en Google e IA.
+      </p>
+
+      <div class="interviews-grid">
+        <article class="interview-card">
+          <div class="interview-photo">
+            <!-- Reemplaza por: <img src="img/entrevista-1.jpg" alt="Foto de entrevista 1"> -->
+            [Foto del entrevistado 1 + lugar o fecha]
+          </div>
+          <div class="interview-body">
+            <span class="interview-role">Entrevista #01 // Rol en la escena o arte</span>
+            <h3>Nombre de la Persona Entrevistada</h3>
+            <p class="interview-qa"><strong>Pregunta clave:</strong> ¿Cómo ves el movimiento actual y qué te mantiene creando?</p>
+            <p class="interview-qa"><strong>Respuesta:</strong> [Escribe aquí un extracto o respuesta real de la entrevista para que Google e IA indexen el texto].</p>
+          </div>
+        </article>
+
+        <article class="interview-card">
+          <div class="interview-photo">
+            <!-- Reemplaza por: <img src="img/entrevista-2.jpg" alt="Foto de entrevista 2"> -->
+            [Foto del entrevistado 2 + lugar o fecha]
+          </div>
+          <div class="interview-body">
+            <span class="interview-role">Entrevista #02 // Rol en la escena o arte</span>
+            <h3>Nombre de la Segunda Persona</h3>
+            <p class="interview-qa"><strong>Pregunta clave:</strong> ¿Qué momento marcó tu recorrido y qué viene ahora?</p>
+            <p class="interview-qa"><strong>Respuesta:</strong> [Escribe aquí la respuesta o resumen de la entrevista].</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. DONACIONES Y PAGO MÓVIL -->
+    <section id="apoyar">
+      <span class="section-tag">06 // APOYO DIRECTO</span>
+      <h2>Donaciones, Pedidos y Pago Móvil</h2>
+      <p class="section-intro">
+        Apoya el proyecto, haz donaciones libres o concreta pedidos de moda única, parches y libros a través de Pago Móvil en Venezuela.
+      </p>
+
+      <div class="payment-grid">
+        <div class="pay-card">
+          <h3>✦ Pago Móvil (Venezuela — Activo)</h3>
+          <div class="pay-data" id="pago-movil-datos">
+            Banco: Banco de Venezuela (0102)<br>
+            Teléfono: 04248312796<br>
+            Cédula: 29864866
+          </div>
+          <button type="button" class="btn btn-primary" id="copy-pm-btn">Copiar Pago Móvil</button>
+          <div class="copy-feedback" id="copy-feedback" aria-live="polite"></div>
+          <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.85rem;">
+            Envía tu comprobante o referencia por contacto directo para confirmar tu pedido o donación.
+          </p>
+        </div>
+
+        <div class="pay-card disabled-future">
+          <h3>✦ Binance / USDT (Próximamente)</h3>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.4rem;">
+            Se activará cuando habilite el teléfono para recibir pagos cripto.
+          </p>
+          <div class="pay-data">
+            Estado: Reservado para activación futura<br>
+            Método: Binance / USDT
+          </div>
+          <span class="btn btn-outline" style="cursor: default;">Próximamente</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>KARAVELA</strong> — Estética Querubín Y2K Púrpura.</div>
+    <div class="social-links">
+      <a href="https://www.youtube.com/@karavelanet" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://soundcloud.com/alive-in-the-tombstone" target="_blank" rel="noopener">SoundCloud</a>
+      <a href="#inicio">Arriba ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const tracks = document.querySelectorAll('.track-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+        tracks.forEach(track => {
+          const category = track.getAttribute('data-category');
+          if (filter === 'all' || category === filter) {
+            track.classList.remove('hidden');
+          } else {
+            track.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    const copyBtn = document.getElementById('copy-pm-btn');
+    const pmData = document.getElementById('pago-movil-datos');
+    const feedback = document.getElementById('copy-feedback');
+
+    copyBtn.addEventListener('click', () => {
+      const cleanText = pmData.innerText.trim();
+      navigator.clipboard.writeText(cleanText).then(() => {
+        feedback.textContent = '✦ Datos de Pago Móvil copiados.';
+        setTimeout(() => {
+          feedback.textContent = '';
+        }, 3500);
+      }).catch(() => {
+        feedback.textContent = 'Copia los datos manualmente.';
+      });
+    });
+  </script>
+</body>
+</html>
